@@ -1,0 +1,196 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+      font-family: "Trebuchet MS", Arial, Helvetica, sans-serif;
+      background: #f0f2f5;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      color: #333;
+    }
+
+header {
+    background: #002b54;
+    color: white;
+    padding: 8px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.header-left span {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.logo-sigaa {
+    font-size: 40px;
+    font-weight: bold;
+    margin-left: 80px;
+}
+
+img {
+    width: 60px;
+    height: 70px;
+    margin-top: -20px;
+}
+
+.user-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    padding: 8px 40px 8px 1100px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+    background: #ccc;
+    border-radius: 50%;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+.card {
+    width: 100%;
+    max-width: 850px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+
+.title-bar {
+    background: #e8f4fd;
+    padding: 20px 25px;
+    border-bottom: 1px solid #bcdff1;
+}
+
+.title-bar h1 {
+    color: #002b54;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.info-box {
+    margin: 20px 25px;
+    padding: 15px 20px;
+    background: #d9edf7;
+    border: 1px solid #bce8f1;
+    border-radius: 6px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #31708f;
+}
+
+.info-icon {
+    width: 32px;
+    height: 32px;
+    background: #5bc0de;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.vinculos-bar {
+    background: #002b54;
+    color: white;
+    padding: 12px 25px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+
+.vinculos-content {
+    padding: 25px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section-title {
+    color: #002b54;
+    font-weight: bold;
+    font-size: 16px;
+    padding-bottom: 8px;
+    border-bottom: 3px solid #002b54;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.vinculo {
+    background: #f7fbff;
+    border: 1px solid #bcdff1;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.vinculo:hover {
+    border-color: #002b54;
+    box-shadow: 0 2px 8px rgba(0,43,84,0.15);
+}
+
+.vinculo strong {
+    color: #002b54;
+    font-size: 15px;
+}
+
+.vinculo small {
+    color: #555;
+    font-size: 13px;
+}
+
+.inativos-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.inativos-link a {
+    color: #002b54;
+    text-decoration: none;
+}
+
+.inativos-link a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #002b54;
+    color: #bcdff1;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+}
+
+footer a {
+    color: #a0d8ff; text-decoration: none; 
+}
